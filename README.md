@@ -5,7 +5,11 @@ About the Project
 FutureCRM is a web-based Client Lead Management System (CRM) developed as part of my Full Stack Web Development Internship.
 
 The application helps administrators manage potential clients, track lead progress and monitor follow-up activities through a central dashboard.
+## Live Demo
 
+Access the deployed FutureCRM application here:
+
+[FutureCRM Live Application](https://futurecrm.onrender.com)
 Features
 
 - Secure admin login and authentication.
