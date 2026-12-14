@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/leads";
+const API_URL = "/api/leads";
 let editingLeadId = null;
 
 const authHeaders = {

@@ -1,4 +1,4 @@
-const LOGIN_API = "http://localhost:5000/api/auth/login";
+const LOGIN_API = "/api/auth/login";
 
 document.getElementById("loginForm").addEventListener("submit", async (event) => {
     event.preventDefault();

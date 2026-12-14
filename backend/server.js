@@ -8,10 +8,13 @@ const leadRoutes = require("./routes/leadRoutes");
 require("dotenv").config();
 const authRoutes = require("./routes/authRoutes");
 const app = express();
+const path = require("path");
 
 // Middleware
 app.use(cors());
 app.use(express.json());
+// Serve frontend files
+app.use(express.static(path.join(__dirname, "../frontend")));
 app.use("/api/auth", authRoutes);
 const protect = require("./middleware/authMiddleware");
 
